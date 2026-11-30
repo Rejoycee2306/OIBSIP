@@ -109,8 +109,5 @@ DataAnalytics-L2-PlayStoreAnalysis/
    ```
 3. Open `Playstore_Analysis.ipynb` in Jupyter and choose **Kernel > Restart & Run All Cells**.
 
-## Demo Video
-LinkedIn demo video: *add your LinkedIn post link here*
-
 ---
 *Dataset credit: L. Gupta, "Google Play Store Apps," Feb 2019. [Online]. Available: https://www.kaggle.com/lava18/google-play-store-apps. This project was completed for educational purposes as part of the Oasis Infobyte internship.*
