@@ -20,10 +20,10 @@ This project combines the Google Play Store app listing dataset with a user-revi
 4. [Project Structure](#project-structure)
 5. [Methodology](#methodology)
 6. [Key Findings](#key-findings)
-7. [Conclusion: Three Data-Driven Insights](#conclusion-three-data-driven-insights)
-8. [Limitations](#limitations)
-9. [How to Run](#how-to-run)
-10. [Demo Video](#demo-video)
+7. [Charts](#charts)
+8. [Conclusion: Three Data-Driven Insights](#conclusion-three-data-driven-insights)
+9. [Limitations](#limitations)
+10. [How to Run](#how-to-run)
 
 ---
 
@@ -87,6 +87,18 @@ DataAnalytics-L2-PlayStoreAnalysis/
 - **Correlations (Spearman):** Reviews and Installs 0.97, Size and Installs 0.31, Price and Installs -0.23, Rating and Installs 0.03.
 - **Pricing:** 7.8% of apps are paid. The median free app has 100,000 installs versus 1,000 for paid apps. Half of paid apps cost $2.99 or less.
 - **Sentiment:** VADER agreed with the file labels on 76.5% of reviews. Video Players (31.9%) and Social (31.5%) have the highest share of negative reviews.
+
+## Charts
+![Top10cat](charts/top10cat.png)
+![Top10CatInstall](charts/top10catinstall.png)
+![RatingsDist](charts/ratingsdist.png)
+![Subplots](charts/subplots.png)
+![AvgRatingCat](charts/avgratingcat.png)
+![SizevsInstall](charts/sizevsinstall.png)
+![ReviewsvsInstall](charts/reviewsvsinstall.png)
+![Heatmap](charts/heatmap.png)
+![FreevsPaid](charts/freevspaid.png)
+![EstimatedRev](charts/estimatedrev.png)
 
 ## Conclusion: Three Data-Driven Insights
 1. **Choose a category by demand per app, not by how many apps it has.** Family has the most apps (1,875) but ranks 4th in total installs (6.2B), while Communication (35.04M installs per app), Video Players (23.98M) and Social (22.96M) have the highest demand per app.
