@@ -89,16 +89,16 @@ DataAnalytics-L2-PlayStoreAnalysis/
 - **Sentiment:** VADER agreed with the file labels on 76.5% of reviews. Video Players (31.9%) and Social (31.5%) have the highest share of negative reviews.
 
 ## Charts
-![Top10cat](charts/top10cat.png)
-![Top10CatInstall](charts/top10catinstall.png)
-![RatingsDist](charts/ratingsdist.png)
-![Subplots](charts/subplots.png)
-![AvgRatingCat](charts/avgratingcat.png)
-![SizevsInstall](charts/sizevsinstall.png)
-![ReviewsvsInstall](charts/reviewsvsinstall.png)
-![Heatmap](charts/heatmap.png)
-![FreevsPaid](charts/freevspaid.png)
-![EstimatedRev](charts/estimatedrev.png)
+![Top10cat](charts/Top10cat.png)
+![Top10CatInstall](charts/Top10CatInstall.png)
+![RatingsDist](charts/RatingsDist.png)
+![Subplots](charts/Subplots.png)
+![AvgRatingCat](charts/AvgRatingCat.png)
+![SizevsInstall](charts/SizevsInstall.png)
+![ReviewsvsInstalls](charts/ReviewsvsInstalls.png)
+![Heatmap](charts/Heatmap.png)
+![FreevsPaid](charts/FreevsPaid.png)
+![EstimatedRev](charts/EstimatedRev.png)
 
 ## Conclusion: Three Data-Driven Insights
 1. **Choose a category by demand per app, not by how many apps it has.** Family has the most apps (1,875) but ranks 4th in total installs (6.2B), while Communication (35.04M installs per app), Video Players (23.98M) and Social (22.96M) have the highest demand per app.
