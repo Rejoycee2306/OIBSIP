@@ -4,15 +4,12 @@
 
 **Intern:** Eseonu Rejoice Adaeze
 
-An exploratory data analysis of Google Play Store apps and user reviews to investigate app-market competition, user demand, ratings, pricing, app size, and review sentiment. The project ends with three data-driven insights for a developer planning to launch a new app.
-
 ---
-
 ## Project Overview
 
-This project combines the Google Play Store app listing dataset with a user-review dataset. The analysis covers data quality and cleaning, category and genre distribution, estimated installs, app ratings, app size, pricing, relationships among numeric variables, and sentiment analysis using VADER.
+This project combines the Google Play Store app listing dataset with a user-review dataset. The analysis covers data quality and cleaning, category and genre distribution, estimated installs, app ratings, app size, pricing, relationships among numeric variables, and sentiment analysis using VADER. The project ends with three data-driven insights for a developer planning to launch a new app.
 
-
+---
 ## Table of Contents
 1. [Objectives](#objectives)
 2. [Dataset](#dataset)
