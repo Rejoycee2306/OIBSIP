@@ -88,6 +88,7 @@ DataAnalytics-L2-PlayStoreAnalysis/
 ## Charts
 ![Top10cat](charts/Top10cat.png)
 ![Top10CatInstall](charts/Top10CatInstall.png)
+![Genres](charts/Genres.png)
 ![RatingsDist](charts/RatingsDist.png)
 ![Subplots](charts/Subplots.png)
 ![AvgRatingCat](charts/AvgRatingCat.png)
@@ -96,6 +97,8 @@ DataAnalytics-L2-PlayStoreAnalysis/
 ![Heatmap](charts/Heatmap.png)
 ![FreevsPaid](charts/FreevsPaid.png)
 ![EstimatedRev](charts/EstimatedRev.png)
+![VADER](charts/VADER.png)
+![SentimentbyCategory](charts/SentimentbyCategory.png)
 
 ## Conclusion: Three Data-Driven Insights
 1. **Choose a category by demand per app, not by how many apps it has.** Family has the most apps (1,875) but ranks 4th in total installs (6.2B), while Communication (35.04M installs per app), Video Players (23.98M) and Social (22.96M) have the highest demand per app.
@@ -117,6 +120,6 @@ DataAnalytics-L2-PlayStoreAnalysis/
    pip install pandas numpy matplotlib seaborn plotly textblob vaderSentiment
    ```
 3. Open `Playstore_Analysis.ipynb` in Jupyter and choose **Kernel > Restart & Run All Cells**.
-
+   
 ---
 *Dataset credit: L. Gupta, "Google Play Store Apps," Feb 2019. [Online]. Available: https://www.kaggle.com/lava18/google-play-store-apps. This project was completed for educational purposes as part of the Oasis Infobyte internship.*
