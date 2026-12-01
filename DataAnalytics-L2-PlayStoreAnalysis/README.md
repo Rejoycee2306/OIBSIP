@@ -109,7 +109,6 @@ DataAnalytics-L2-PlayStoreAnalysis/
 
 ## Limitations
 - Installs are minimum bucket values (e.g. "10,000+" counted as 10,000), so install and revenue figures are estimates.
-- Estimated revenue ignores Google's commission and in-app purchases.
 - Only a sample of apps have reviews, so sentiment describes the reviewed apps, not the whole store.
 - VADER tends to label Negative and Neutral reviews as Positive, so positive shares may be slightly optimistic.
 - The dataset is a snapshot of the Play Store (updates up to 2018).
