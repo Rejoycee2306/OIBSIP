@@ -99,6 +99,8 @@ DataAnalytics-L2-PlayStoreAnalysis/
 ![EstimatedRev](charts/EstimatedRev.png)
 ![VADER](charts/VADER.png)
 ![SentimentbyCategory](charts/SentimentbyCategory.png)
+![PlotlyAvgRatingbyCat](charts/PlotlyAvgRatingbyCat.png)
+![PlotlyTop15Categories](charts/PlotlyTop15Categories.png)
 
 ## Conclusion: Three Data-Driven Insights
 1. **Choose a category by demand per app, not by how many apps it has.** Family has the most apps (1,875) but ranks 4th in total installs (6.2B), while Communication (35.04M installs per app), Video Players (23.98M) and Social (22.96M) have the highest demand per app.
